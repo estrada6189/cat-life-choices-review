@@ -3,7 +3,7 @@
 
 import os
 
-LINE = "Two stars: warm lap, reliable food, but he works late, dates badly, and still thinks the red dot is mine to catch."
+LINE = "Two stars: warm lap, decent food, but he works late, dates women who call me 'the other one', and still thinks the red dot is mine to catch."
 
 def main():
     assert 1 <= len(LINE) <= 199, f"line must be 1-199 chars, got {len(LINE)}"
